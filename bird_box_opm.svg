@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="950" viewBox="0 0 1500 950" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <defs>
+    <style>
+      .obj{fill:#f1f8e9;stroke:#2e7d32;stroke-width:2}
+      .info{fill:#ffffff;stroke:#2e7d32;stroke-width:2}
+      .env{fill:#ffffff;stroke:#2e7d32;stroke-width:2;stroke-dasharray:7 4}
+      .sh{fill:#b0b0b0}
+      .proc{fill:#e3f2fd;stroke:#1565c0;stroke-width:2.5}
+      .state{fill:#fff3e0;stroke:#8d6e63;stroke-width:1.5}
+      .ln{stroke:#37474f;stroke-width:1.6;fill:none}
+      .t{font-size:13px;font-weight:600;fill:#1b1b1b;text-anchor:middle}
+      .s{font-size:11px;fill:#555555;text-anchor:middle}
+      .st{font-size:12px;fill:#4e342e;text-anchor:middle}
+      .lg{font-size:12px;fill:#333333}
+      .grp{font-size:11px;letter-spacing:1.5px;fill:#78909c;text-anchor:middle;font-weight:600}
+      .tag{font-size:11px;font-style:italic;fill:#37474f;text-anchor:middle}
+    </style>
+    <marker id="arw" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#37474f"/>
+    </marker>
+    <marker id="agt" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <circle cx="6" cy="6" r="5" fill="#37474f"/>
+    </marker>
+    <marker id="ins" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <circle cx="6" cy="6" r="4.8" fill="#ffffff" stroke="#37474f" stroke-width="1.6"/>
+    </marker>
+    <marker id="tgd" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M1,1 L11,6 L1,11" fill="none" stroke="#37474f" stroke-width="1.6"/>
+    </marker>
+  </defs>
+
+  <rect width="1500" height="950" fill="#ffffff"/>
+
+  <text x="750" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#1b1b1b">AI Bird Watching Box — OPM System Diagram (SD)</text>
+  <text x="750" y="58" text-anchor="middle" font-size="13" fill="#555555">One main process · system boundary · agent, instruments, inputs and results</text>
+
+  <!-- Environment headings -->
+  <text x="150" y="120" class="grp">ENVIRONMENT</text>
+  <text x="150" y="134" class="grp">(outside)</text>
+  <text x="1350" y="120" class="grp">ENVIRONMENT</text>
+  <text x="1350" y="134" class="grp">(outside)</text>
+
+  <!-- ================= SYSTEM BOUNDARY ================= -->
+  <rect x="300" y="90" width="900" height="700" rx="18" fill="none" stroke="#455a64" stroke-width="2.2" stroke-dasharray="12 7"/>
+  <text x="322" y="114" font-size="13" font-weight="700" fill="#455a64">SYSTEM BOUNDARY · AI Bird Watching Box (inside)</text>
+  <text x="750" y="140" class="grp">INSTRUMENTS</text>
+  <text x="750" y="765" class="grp">INSTRUMENTS</text>
+  <text x="1100" y="308" class="grp">RESULTS</text>
+
+  <!-- ===== MAIN PROCESS ===== -->
+  <ellipse cx="750" cy="445" rx="150" ry="55" class="proc"/>
+  <text x="750" y="452" text-anchor="middle" font-size="20" font-weight="700" fill="#0d47a1">Bird Watching</text>
+
+  <!-- ===== Instruments: top row ===== -->
+  <rect x="334" y="154" width="170" height="60" class="sh"/>
+  <rect x="330" y="150" width="170" height="60" class="obj"/>
+  <text x="415" y="175" class="t">Weatherproof Housing</text>
+  <text x="415" y="193" class="s">IP65 · survives weather</text>
+
+  <rect x="557" y="154" width="170" height="60" class="sh"/>
+  <rect x="553" y="150" width="170" height="60" class="obj"/>
+  <text x="638" y="175" class="t">NoIR Camera</text>
+  <text x="638" y="193" class="s">fixed focus · day &amp; night</text>
+
+  <rect x="781" y="154" width="170" height="60" class="sh"/>
+  <rect x="777" y="150" width="170" height="60" class="obj"/>
+  <text x="862" y="175" class="t">IR Illuminator</text>
+  <text x="862" y="193" class="s">850 nm · records in the dark</text>
+
+  <rect x="1004" y="154" width="170" height="60" class="sh"/>
+  <rect x="1000" y="150" width="170" height="60" class="obj"/>
+  <text x="1085" y="175" class="t">Lens Heater</text>
+  <text x="1085" y="193" class="s">anti-fog · clear images</text>
+
+  <line x1="415" y1="210" x2="680" y2="396" class="ln" marker-end="url(#ins)"/>
+  <line x1="638" y1="210" x2="725" y2="391" class="ln" marker-end="url(#ins)"/>
+  <line x1="862" y1="210" x2="775" y2="391" class="ln" marker-end="url(#ins)"/>
+  <line x1="1085" y1="210" x2="820" y2="396" class="ln" marker-end="url(#ins)"/>
+
+  <!-- ===== Instruments: bottom row ===== -->
+  <rect x="334" y="684" width="170" height="60" class="sh"/>
+  <rect x="330" y="680" width="170" height="60" class="obj"/>
+  <text x="415" y="705" class="t">PIR Motion Sensor</text>
+  <text x="415" y="723" class="s">triggers recording</text>
+
+  <rect x="557" y="684" width="170" height="60" class="sh"/>
+  <rect x="553" y="680" width="170" height="60" class="obj"/>
+  <text x="638" y="705" class="t">Raspberry Pi 3</text>
+  <text x="638" y="723" class="s">edge computer</text>
+
+  <rect x="777" y="680" width="170" height="60" class="info"/>
+  <text x="862" y="705" class="t">AI Model</text>
+  <text x="862" y="723" class="s">YOLO + species classifier</text>
+
+  <rect x="1004" y="684" width="170" height="60" class="sh"/>
+  <rect x="1000" y="680" width="170" height="60" class="obj"/>
+  <text x="1085" y="705" class="t">microSD Storage</text>
+  <text x="1085" y="723" class="s">image / video archive</text>
+
+  <line x1="415" y1="680" x2="680" y2="494" class="ln" marker-end="url(#ins)"/>
+  <line x1="638" y1="680" x2="725" y2="499" class="ln" marker-end="url(#ins)"/>
+  <line x1="862" y1="680" x2="775" y2="499" class="ln" marker-end="url(#ins)"/>
+  <line x1="1085" y1="680" x2="820" y2="494" class="ln" marker-end="url(#ins)"/>
+
+  <!-- ===== Results (inside) ===== -->
+  <rect x="1020" y="320" width="160" height="60" class="info"/>
+  <text x="1100" y="340" class="t">Image &amp; Video</text>
+  <text x="1100" y="356" class="t">Archive</text>
+  <text x="1100" y="372" class="s">labelled by species</text>
+  <line x1="886" y1="422" x2="1020" y2="350" class="ln" marker-end="url(#arw)"/>
+
+  <rect x="1020" y="500" width="160" height="50" class="info"/>
+  <text x="1100" y="530" class="t">Total Visitor Count</text>
+  <line x1="891" y1="464" x2="1020" y2="525" class="ln" marker-end="url(#arw)"/>
+
+  <rect x="1020" y="565" width="160" height="47" class="info"/>
+  <text x="1100" y="593" class="t">Species Count</text>
+  <line x1="865" y1="480" x2="1020" y2="588" class="ln" marker-end="url(#arw)"/>
+
+  <!-- ===== Environment: left ===== -->
+  <!-- Weather -->
+  <rect x="44" y="154" width="220" height="56" class="sh"/>
+  <rect x="40" y="150" width="220" height="56" class="env"/>
+  <text x="150" y="174" class="t">Weather</text>
+  <text x="150" y="192" class="s">rain · frost · heat · wind</text>
+  <line x1="260" y1="178" x2="330" y2="178" class="ln" marker-end="url(#tgd)"/>
+  <text x="295" y="170" class="tag">acts on</text>
+
+  <!-- Visitor: input + result (state change) -->
+  <rect x="44" y="364" width="220" height="132" class="sh"/>
+  <rect x="40" y="360" width="220" height="132" class="env"/>
+  <text x="150" y="382" class="t">Visitor</text>
+  <text x="150" y="398" class="s">bird · squirrel · cat …</text>
+  <rect x="55" y="410" width="190" height="30" rx="9" class="state"/>
+  <text x="150" y="430" class="st">unidentified</text>
+  <rect x="55" y="452" width="190" height="30" rx="9" class="state"/>
+  <text x="150" y="472" class="st">identified &amp; counted</text>
+  <line x1="245" y1="425" x2="602" y2="437" class="ln" marker-end="url(#arw)"/>
+  <line x1="602" y1="455" x2="245" y2="467" class="ln" marker-end="url(#arw)"/>
+  <text x="420" y="420" class="tag">input</text>
+  <text x="420" y="481" class="tag">result</text>
+
+  <!-- Electrical Energy: consumed input -->
+  <rect x="44" y="604" width="220" height="50" class="sh"/>
+  <rect x="40" y="600" width="220" height="50" class="env"/>
+  <text x="150" y="622" class="t">Electrical Energy</text>
+  <text x="150" y="639" class="s">mains 5 V or battery / solar</text>
+  <line x1="260" y1="625" x2="620" y2="472" class="ln" marker-end="url(#arw)"/>
+  <text x="400" y="555" class="tag">consumed</text>
+
+  <!-- ===== Environment: right ===== -->
+  <rect x="1244" y="421" width="210" height="56" class="sh"/>
+  <rect x="1240" y="417" width="210" height="56" class="env"/>
+  <text x="1345" y="441" class="t">Bird Watcher</text>
+  <text x="1345" y="458" class="s">human · sets up, reviews</text>
+  <line x1="1240" y1="445" x2="900" y2="445" class="ln" marker-end="url(#agt)"/>
+  <text x="960" y="437" class="tag">agent</text>
+
+  <!-- ================= LEGEND ================= -->
+  <rect x="30" y="810" width="1440" height="125" rx="10" fill="#fafafa" stroke="#cfd8dc"/>
+  <text x="48" y="832" font-size="13" font-weight="700" fill="#333333">Legend</text>
+
+  <rect x="54" y="846" width="70" height="28" class="sh"/>
+  <rect x="50" y="842" width="70" height="28" class="obj"/>
+  <text x="130" y="861" class="lg">Physical object</text>
+
+  <rect x="250" y="842" width="70" height="28" class="info"/>
+  <text x="330" y="861" class="lg">Informational object</text>
+
+  <rect x="484" y="846" width="70" height="28" class="sh"/>
+  <rect x="480" y="842" width="70" height="28" class="env"/>
+  <text x="560" y="861" class="lg">Environmental object (outside)</text>
+
+  <ellipse cx="800" cy="856" rx="40" ry="15" class="proc"/>
+  <text x="850" y="861" class="lg">Process (name ends in -ing)</text>
+
+  <rect x="1030" y="840" width="80" height="32" class="info"/>
+  <rect x="1042" y="846" width="56" height="20" rx="7" class="state"/>
+  <text x="1070" y="860" class="st" font-size="11">state</text>
+  <text x="1120" y="861" class="lg">State (inside object)</text>
+
+  <rect x="1270" y="842" width="60" height="28" rx="6" fill="none" stroke="#455a64" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="1340" y="861" class="lg">System boundary</text>
+
+  <line x1="50" y1="905" x2="115" y2="905" class="ln" marker-end="url(#agt)"/>
+  <text x="125" y="909" class="lg">Agent link (human enabler)</text>
+
+  <line x1="330" y1="905" x2="395" y2="905" class="ln" marker-end="url(#ins)"/>
+  <text x="405" y="909" class="lg">Instrument link (non-human enabler)</text>
+
+  <line x1="660" y1="905" x2="725" y2="905" class="ln" marker-end="url(#arw)"/>
+  <text x="735" y="909" class="lg">Consumption / input (object → process)</text>
+
+  <line x1="980" y1="905" x2="1045" y2="905" class="ln" marker-end="url(#arw)"/>
+  <text x="1055" y="909" class="lg">Result (process → object)</text>
+
+  <line x1="1225" y1="905" x2="1290" y2="905" class="ln" marker-end="url(#tgd)"/>
+  <text x="1300" y="909" class="lg">Tagged structural link</text>
+</svg>

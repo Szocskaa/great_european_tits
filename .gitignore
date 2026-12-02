@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv*/
+
+# PyTorch weights (re-downloaded automatically by `yolo export`)
+models/*.pt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
